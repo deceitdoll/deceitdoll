@@ -1,4 +1,4 @@
-## Hi there 👋
+<img width="1645" height="435" alt="image" src="https://github.com/user-attachments/assets/b44f47a3-d316-4fec-8b1b-25a9925ab36c" />
 
 <!--
 **deceitdoll/deceitdoll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
