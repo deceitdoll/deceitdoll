@@ -16,4 +16,10 @@
 </td>
 </tr>
 </table>
+</div> 
+
+<div align="center">
+  <img src="https://64.media.tumblr.com/e8a54e1dbf4056dd4bbad477e977607f/ca24d79c1e790042-db/s500x750/d3079403968b87beb84f4ac18e994459d83838b8.gifv"
+       width="1640"
+       alt="Animated Kitsune Banner">
 </div>
